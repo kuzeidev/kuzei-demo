@@ -1,0 +1,1 @@
+function r(t){let e=String(t.getFullYear()).padStart(4,"0"),n=String(t.getMonth()+1).padStart(2,"0"),a=String(t.getDate()).padStart(2,"0");return`${e}-${n}-${a}`}function o(t){let e=new Date(t);return new Date(e.getUTCFullYear(),e.getUTCMonth(),e.getUTCDate())}export{r as a,o as b};

@@ -1,0 +1,1 @@
+import{c as s}from"./chunk-Z6SHQEV3.js";function l(u,b){return new s(t=>{let e=!1,r=0,c=()=>{let o=++r;u().then(n=>{!e&&o===r&&t.next(n)}).catch(n=>{!e&&o===r&&t.error(n)})};c();let i=b.subscribe(()=>c());return()=>{e=!0,i.unsubscribe()}})}export{l as a};

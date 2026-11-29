@@ -1,0 +1,1 @@
+var o=[{key:"hr",label:"HR",routePrefix:"/hr",icon:"people",color:"#3b82f6"},{key:"crm",label:"CRM",routePrefix:"/crm",icon:"payments",color:"#8b5cf6"},{key:"kanban",label:"Projects",routePrefix:"/projects",icon:"task_alt",color:"#6366f1"}],r=o.map(e=>e.key);export{o as a,r as b};
