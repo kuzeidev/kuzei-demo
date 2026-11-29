@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Click through read-only demos of the Kuzei business suite and the Kuzei GitHub Analyzer." />
+    <title>Kuzei demos</title>
+    <link rel="icon" href="kuzei-logo.svg" type="image/svg+xml" />
+    <style>
+      :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #161616; background: #fcfcfa; line-height: 1.6; }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header, main, footer { width: min(100% - 40px, 960px); margin-inline: auto; }
+      header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid #e5e5e5; }
+      header img { width: 120px; height: 32px; }
+      a { color: inherit; text-underline-offset: 4px; }
+      a:focus-visible { outline: 2px solid #161616; outline-offset: 4px; border-radius: 4px; }
+      .intro { padding: 64px 0 40px; }
+      .eyebrow { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #595959; margin: 0; }
+      h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.15; letter-spacing: -.035em; margin: 12px 0 16px; }
+      .lead { font-size: 1.15rem; max-width: 620px; margin: 0; color: #333; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; padding-bottom: 56px; }
+      .card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid #e2e2dc; border-radius: 12px; background: #fff; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+      .card:hover { border-color: #161616; box-shadow: 0 8px 24px rgba(0,0,0,.06); transform: translateY(-2px); }
+      .tag { align-self: flex-start; font-size: .75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+      .suite .tag { background: #e0e7ff; color: #3730a3; }
+      .analyzer .tag { background: #fef3c7; color: #92400e; }
+      .card h2 { font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.2; margin: 0; }
+      .card p { margin: 0; color: #444; }
+      .card ul { margin: 0; padding-left: 18px; color: #444; font-size: .95rem; }
+      .open { margin-top: auto; padding-top: 8px; font-weight: 600; }
+      .note { border-left: 2px solid #999; padding-left: 16px; color: #595959; font-size: .9rem; margin: 0 0 48px; }
+      footer { padding: 24px 0 40px; border-top: 1px solid #e5e5e5; font-size: .875rem; color: #595959; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="https://kuzei.dev/"><img src="kuzei-logo.svg" alt="Kuzei" /></a>
+      <a href="https://kuzei.dev/">kuzei.dev</a>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">Live demos</p>
+        <h1>Try Kuzei in your browser</h1>
+        <p class="lead">Both demos open signed in as an admin of a fictional company, with sample data. Nothing to install and no account needed.</p>
+      </section>
+      <section class="cards" aria-label="Demos">
+        <a class="card suite" href="suite/">
+          <span class="tag">Business suite</span>
+          <h2>Kuzei Business Suite</h2>
+          <p>People, sales and projects in one self-hosted workspace.</p>
+          <ul>
+            <li>HR: people, departments, time off</li>
+            <li>CRM: contacts, deals and activity</li>
+            <li>Project boards with tasks and comments</li>
+          </ul>
+          <span class="open">Open demo →</span>
+        </a>
+        <a class="card analyzer" href="analyzer/">
+          <span class="tag">GitHub Analyzer</span>
+          <h2>Kuzei GitHub Analyzer</h2>
+          <p>Engineering delivery analytics from your GitHub repositories.</p>
+          <ul>
+            <li>Weekly throughput, cycle time and review health</li>
+            <li>Per-engineer breakdown and trends</li>
+            <li>Reports with PDF export</li>
+          </ul>
+          <span class="open">Open demo →</span>
+        </a>
+      </section>
+      <p class="note">These demos are read-only: you can look at every page, but nothing you change is saved. All people, companies and repositories in them are made up.</p>
+    </main>
+    <footer>© Kuzei · <a href="https://kuzei.dev/privacy.html">Privacy</a></footer>
+  </body>
+</html>
