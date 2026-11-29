@@ -8,5 +8,6 @@ Static, read-only demos served at https://demo.kuzei.dev via GitHub Pages.
 
 The demos have no backend. Each app's demo build answers its API calls in the
 browser from bundled sample data and refuses every write. The source workflows
-push here with a write deploy key, whose private half is the `DEMO_DEPLOY_KEY`
-secret in each source repository.
+push here with `DEMO_PUBLISH_TOKEN`, a fine-grained token limited to this
+repository (Contents read/write), stored as a secret in both source
+repositories. It expires; renew it in both places together.
